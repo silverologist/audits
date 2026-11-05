@@ -4,13 +4,15 @@
 
 | Date | Project | Description | Report | Organization | Language |
 |------|---------|-------------|--------|--------------|----------|
+| 2026.11 | Undisclosed | Undisclosed | - | [ClarityAlliance](https://www.clarityalliance.org/) | Clarity |
 | 2026.10 | Undisclosed | Undisclosed | - | [ClarityAlliance](https://www.clarityalliance.org/) | Clarity |
+| 2026.10 | [Zest](https://www.zestprotocol.com/) | Concentrated liquidity market maker | [Link](https://github.com/Clarity-Alliance/audits/blob/main/Clarity%20Alliance%20-%20Zest%20Protocol%20CLMM.pdf) | [ClarityAlliance](https://www.clarityalliance.org/) | Clarity |
 | 2026.09 | Undisclosed | Undisclosed | - | [CybaSecurity](https://cybasecurity.io/) | Solidity |
 | 2026.08 | [Accountable](https://www.accountable.capital/) | Collateral fixed-term strategy | [Link](https://github.com/cybasecurity/audits/blob/main/reports/Accountable_Collateral_Fixed-Term_Strategy_Audit_Report_v1.1.pdf) | [CybaSecurity](https://cybasecurity.io/) | Solidity |
 | 2026.07 | [StacksLabs](https://stackslabs.com/) | Pyth Lazer integration on Stacks | [Link](https://github.com/stx-labs/stacks-pyth-lazer/blob/main/audits/2026-07-27%20-%20Clarity%20Alliance.pdf) | [ClarityAlliance](https://www.clarityalliance.org/) | Clarity |
 | 2026.07 | [StackingDAO](https://www.stackingdao.com/) | Protocol rewrite for PoX-5 | [Link](https://clarity-alliance.github.io/audits/Clarity%20Alliance%20-%20Stacking%20DAO%20PoX-5.pdf) | [ClarityAlliance](https://www.clarityalliance.org/) | Clarity |
 | 2026.06 | [Accountable](https://www.accountable.capital/) | Staking module | - | [CybaSecurity](https://cybasecurity.io/) | Solidity |
-| 2026.05 | [StacksLabs](https://stackslabs.com/) | PoX-5 (major consensus upgrade) | - | [ClarityAlliance](https://www.clarityalliance.org/) | Rust<br>Clarity |
+| 2026.05 | [StacksLabs](https://stackslabs.com/) | PoX-5 (major consensus upgrade) | [Link](https://clarity-alliance.github.io/audits/Clarity%20Alliance%20-%20Stacking%20DAO%20PoX-5.pdf) | [ClarityAlliance](https://www.clarityalliance.org/) | Rust<br>Clarity |
 | 2026.03 | [Granite](https://www.granite.world/) | Enhancements and fix review | [Link](https://github.com/cybasecurity/audits/blob/main/reports/2026-05-22-Granite-Security-Enhancements-Audit.pdf) | [CybaSecurity](https://cybasecurity.io/) | Solidity |
 | 2026.03 | [Accountable](https://www.accountable.capital/) | Vault feature module | - | [CybaSecurity](https://cybasecurity.io/) | Solidity |
 | 2026.02 | [Sodax](https://www.sodax.com/) | Cross chain liquidity | [Link](https://github.com/icon-project/sodax-sdks/blob/main/Audits/2026.02.26%20-%20Final%20-%20Sodax%20Collaborative%20Audit%20Report%201772065303.pdf) | [CybaSecurity](https://cybasecurity.io/) | Clarity |
